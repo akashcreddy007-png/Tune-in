@@ -1,0 +1,283 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "League Spartan", sans-serif;
+}
+#section-1{
+  width: 100%;
+  height: 100vh;
+}
+
+.nav-bar{
+    display: flex;
+    position: relative;
+    padding-top: 1vw;
+    font-family: "League Spartan", sans-serif;
+    font-size: small;
+}
+
+
+.nav-tools{
+    position: relative;
+    right: -35.5vw;
+   
+}
+
+#nav-tools-id{
+    position: relative;
+    right: 0;
+    padding-top: 5vh;
+}
+
+.logo img{
+   height: 12vh;
+
+}
+
+.list {
+  display: flex;
+  list-style-type: none;
+  position: relative; 
+  .list-items {
+     margin-right: 2vw;
+    }
+   .active{
+    font-weight: 600;
+   }
+  a {
+     position: relative;
+     top: 1vh;
+     color: aliceblue;
+     text-decoration: none;
+    }
+  button{
+    position: relative;
+    top: -.5vh;
+    border-radius: 5vw;
+    text-align: center;
+    background-color: aliceblue;
+    height: 4.5vh;
+    width: 5vw;
+    color: black;
+    font-weight: 550;
+    transition: 0.3s ease-in-out;
+    font-family: "League Spartan", sans-serif;
+  }
+  button:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+  }
+}
+
+.list a:hover {
+  color: #ffd700;
+}
+
+.text{
+    width: 50vw;
+    height: fit-content;
+    margin: auto;
+    margin-top: 5vh;
+}
+
+.head{
+      height: fit-content;
+      width: 100%;
+      font-size: 3vh;
+      color: aliceblue;
+      text-align: center;
+}
+
+.sub-text {
+  margin-top: 5vh;
+  width: 100%;
+  text-align: center; 
+}
+
+.input-box {
+  width: 80%;
+  height: 45px; 
+  padding: 0 20px;
+  font-size: 16px;
+  color: #333;
+  border: none;
+  outline: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #ffffff, #f7f7f7);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.input-box::placeholder {
+  color: #888;
+}
+#bg-video {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: 100vh;
+  z-index: -2;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: -1;
+}
+
+.input-box:focus {
+  background: linear-gradient(90deg, #fff, #f0f0f0);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.search-tools{
+  padding-left: 4.5vw;
+  color: aliceblue;
+}
+
+.tool-list{
+  display: flex;
+  list-style: none;
+  
+}
+
+.tool-list-items{
+  margin-left: 2vw;
+  padding: 5px;
+  border: solid aliceblue 1px;
+  border-radius: 15vw;
+  width: 3vw;
+  text-align: center;
+  transition: 0.5s ease;
+}
+
+.tool-list-items:hover{
+  background-color: aliceblue;
+  cursor: pointer;
+  color: black;
+}
+
+.music-gallery{
+  width: 100%;
+  height: 56vh;
+  display: flex;
+  flex-wrap: wrap;
+  overflow: hidden;
+  
+}
+
+.gallery-items{
+  width: 20%;
+  margin-left: 2vw;
+  height: 25vh;
+  overflow: hidden;
+  margin-top: 2vh;
+  transition: opacity 0.4s ease, 
+              transform 0.4s ease,
+              max-height 0.5s ease,
+              width 0.5s ease,
+              margin 0.5s ease,
+              padding 0.5s ease;
+  transform: scale(1);
+  .image-container{
+    img{
+      height: 20vh;
+      width: 100%;
+    }
+    p{
+      text-align: center;
+      color: #f7f7f7;
+      font-family: 'Times New Roman', Times, serif;
+      margin-top: 0;
+      font-size: larger;
+    }
+  }
+}
+
+
+
+
+/* --- Audio Popup Modal Styles --- */
+.audio-modal {
+  display: none; /* Hidden by default */
+  position: fixed; 
+  z-index: 1000; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgba(0, 0, 0, 0.7); /* Black w/ opacity */
+  
+  /* For centering the content */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Modal Content */
+.modal-content {
+  position: relative;
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 500px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.modal-content audio {
+  width: 100%; /* Make the player fill the modal width */
+}
+
+/* The Close Button */
+.close-btn {
+  color: #aaa;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Class added by JS to show the modal */
+.audio-modal.active {
+  display: flex;
+}
+
+/* --- Filtering Transition Styles --- */
+
+.tool-list-items.active-filter {
+  background-color: aliceblue;
+  color: black;
+  font-weight: 600;
+}
+.gallery-items.item-hidden {
+  opacity: 0;
+  transform: scale(0.9);
+  max-height: 0;
+  width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0; 
+}
+
+.gallery-items .image-container a {
+  display: block;
+  cursor: pointer;
+}

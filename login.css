@@ -1,0 +1,161 @@
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+#section-1{
+  background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('images/website.jpg') center/cover no-repeat;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.auth-container {
+  width: 30vw;
+  min-width: 300px;
+  margin: auto;
+  margin-top: 10vh;
+  padding: 3vw;
+  background:linear-gradient();
+  border-radius: 2vw;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+#signup-container{
+  position: relative;
+  top: -10vh;
+}
+
+.logo img{
+   height: 12vh;
+
+}
+
+.nav-bar{
+    display: flex;
+
+}
+
+.nav-tools{
+    margin-left: 70vw;
+}
+
+.list {
+  display: flex;
+  list-style-type: none;
+  position: relative; 
+  .list-items {
+     margin-right: 2vw;
+    }
+  a {
+     position: relative;
+     top: 1vh;
+     color: aliceblue;
+     text-decoration: none;
+    }
+}
+
+.auth-heading {
+  font-size: 4vh;
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+  margin-bottom: 1vh;
+}
+
+.auth-subtext {
+  color: #6d6d6d;
+  font-size: 1rem;
+  margin-bottom: 4vh;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2vh;
+}
+
+/* Input fields inherit your base .input-box styling */
+.auth-form .input-box {
+  width: 100%;
+  height: 45px;
+  padding: 0 20px;
+  font-size: 1rem;
+  color: #333;
+  border: none;
+  outline: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #ffffff, #f7f7f7);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.auth-form .input-box:focus {
+  background: linear-gradient(90deg, #fff, #f0f0f0);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Auth Button */
+.auth-btn {
+  width: 100%;
+  height: 45px;
+  border-radius: 25px;
+  background-color: aliceblue;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  font-family: "League Spartan", sans-serif;
+  margin-top: 1vh;
+}
+
+.auth-btn:hover {
+  transform: scale(1.05);
+  background-color: #ffd700;
+}
+
+/* Bottom Text */
+.auth-text {
+  color: aliceblue;
+  margin-top: 3vh;
+  font-size: 0.9rem;
+}
+
+.auth-text a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.auth-text a:hover {
+  text-decoration: underline;
+}
+
+.error-message {
+  color: #ffd700; /* Uses your site's yellow link color */
+  text-align: center;
+  font-weight: 600;
+  min-height: 1.25rem; /* Prevents layout from jumping */
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+  .auth-container {
+    width: 80vw;
+    padding: 6vw;
+  }
+
+  .auth-heading {
+    font-size: 3.5vh;
+  }
+
+  .auth-btn {
+    height: 50px;
+    font-size: 1rem;
+  }
+}

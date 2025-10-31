@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Your Website</title>
+  <link rel="stylesheet" href="login.css">
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <section id="section-1">
+    <!-- Navigation -->
+    <div class="nav-bar">
+      <div class="logo">
+        <img src="images/logo.png" alt="Logo">
+      </div>
+      <div class="nav-tools">
+        <ul class="list">
+          <li class="list-items"><a href="index-2.html">Home</a></li>
+          <li class="list-items"><a href="login.html">Login</a></li>
+          <li class="list-items active"><a href="signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Auth Container -->
+    <div class="auth-container" id="signup-container">
+      <h2 class="auth-heading">Create Account</h2>
+      <p class="auth-subtext">Join us and get started</p>
+
+      <form class="auth-form" id="signup-form" >
+        <input type="text" class="input-box"id="signup-name"  placeholder="Full Name" required>
+        <input type="email" class="input-box" id="signup-email" placeholder="Email" required>
+        <input type="password" class="input-box" id="signup-password"  placeholder="Password" required>
+        <input type="password" class="input-box" id="signup-confirm-password" placeholder="Confirm Password" required>
+
+        <button type="submit" class="auth-btn">Sign Up</button>
+        <p id="error-message" class="error-message"></p>
+        <p class="auth-text">
+          Already have an account? <a href="login.html">Login</a>
+        </p>
+      </form>
+    </div>
+  </section>
+  <script type="module" src="signup1.js"></script>
+</body>
+</html>
